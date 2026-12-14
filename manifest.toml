@@ -5,7 +5,7 @@ name = "Rallly"
 description.en = "Tool for creating scheduling polls"
 description.fr = "Outil de création de sondages de planification"
 
-version = "4.17.2~ynh1"
+version = "4.18.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -42,11 +42,11 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    amd64.url = "https://github.com/orhtej2/rallly-build/releases/download/v4.17.2/rallly-web-release-amd64.tar.gz"
-    amd64.sha256 = "55210ab548a14f97b8587efd05409b0a308f2997bd1be209be53f775972fc676"
+    amd64.url = "https://github.com/orhtej2/rallly-build/releases/download/v4.18.0/rallly-web-release-amd64.tar.gz"
+    amd64.sha256 = "5c9314e1c73e8841cb621c2fa1af741d8a911e51cce8106cd4ba41b66e84a6da"
 
-    arm64.url = "https://github.com/orhtej2/rallly-build/releases/download/v4.17.2/rallly-web-release-arm64.tar.gz"
-    arm64.sha256 = "a2fb8432447750af39f4a8789c9875601ae0cbbe4a93423c9b9644178c9a42d2"
+    arm64.url = "https://github.com/orhtej2/rallly-build/releases/download/v4.18.0/rallly-web-release-arm64.tar.gz"
+    arm64.sha256 = "64d1d886288bb8d4e5b4ab418093e58e1c3e22c98fba4102f13e51b65b35a941"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.upstream = "https://github.com/orhtej2/rallly-build"
